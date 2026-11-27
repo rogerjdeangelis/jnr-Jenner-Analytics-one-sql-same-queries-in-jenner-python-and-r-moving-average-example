@@ -11,7 +11,7 @@
     https://github.com/rogerjdeangelis/jnr-Jenner-Analytics-one-sql-same-queries-in-jenner-python-and-r-moving-average-example
 
     PROBLEM
-      Compute a three-day moving average of weight loss in ounces by sex
+      Compute a three-day moving average age by sex
 
     Jenner Analytics PROC FSQL provides a bridge between Jenner, R, and Python, and vice versa.
     SQL is a self-documenting, powerful programming language, especially with extensions.
@@ -108,7 +108,7 @@
     /**************************************************************************************************************************/
 
     data workx.diet;
-      input day sex$ weight @@;
+      input day sex$ age @@;
     cards4;
     1 F 14 2 F 11 3 F 14 4 F 12
     5 F 15 6 F 14 7 F 13 8 F 12
