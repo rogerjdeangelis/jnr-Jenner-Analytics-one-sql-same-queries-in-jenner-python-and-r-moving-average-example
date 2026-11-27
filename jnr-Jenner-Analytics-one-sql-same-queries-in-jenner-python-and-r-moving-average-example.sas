@@ -7,7 +7,7 @@ Jenner Analytics one sql same queries in jenner python and r moving average exam
 Too long to post; see
 https://github.com/rogerjdeangelis/jnr-Jenner-Analytics-one-sql-same-queries-in-jenner-python-and-r-moving-average-example
 PROBLEM
-  Compute a three-day moving average of weight loss in ounces by sex
+  Compute a three-day moving average of age by sex
 
 Jenner Analytics FSQL provides a bridge from Jenner to R and Python and vice versa.
 SQL is a self-documenting, powerful programming language, especially with extensions.
