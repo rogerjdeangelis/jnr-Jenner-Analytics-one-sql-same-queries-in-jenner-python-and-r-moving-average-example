@@ -1,0 +1,1 @@
+# jnr-Jenner-Analytics-one-sql-same-queries-in-jenner-python-and-r-moving-average-example
